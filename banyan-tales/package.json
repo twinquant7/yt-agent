@@ -1,0 +1,9 @@
+{
+  "name": "banyan-tales",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "googleapis": "173.0.0",
+    "kokoro-js": "1.2.1"
+  }
+}

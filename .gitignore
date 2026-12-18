@@ -1,0 +1,18 @@
+# Never commit sign-in files, media or run output
+secrets/
+*.token*
+youtube-tokens*.json
+client_secret*.json
+node_modules/
+kokoro-model/
+videos/
+episodes/
+runs/
+work/
+*.mp4
+*.wav
+*.log
+*.bak
+log.json
+last-run.json
+insights.json
